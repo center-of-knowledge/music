@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>EchoWave - Profile</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-900 text-white flex flex-col min-h-screen">
+
+  <header class="bg-gradient-to-r from-purple-600 to-black p-4 flex items-center justify-between">
+    <div class="flex items-center space-x-3">
+      <img src="logo.png" alt="EchoWave Logo" class="w-10 h-10"/>
+      <h1 class="text-2xl font-bold">EchoWave</h1>
+    </div>
+    <nav id="navMenu" class="space-x-4"></nav>
+  </header>
+
+  <section class="p-6">
+    <h2 class="text-2xl font-semibold mb-4">My Profile</h2>
+    <div class="bg-gray-800 p-4 rounded">
+      <p><strong>Name:</strong> <span id="userName"></span></p>
+      <p><strong>Email:</strong> <span id="userEmail"></span></p>
+    </div>
+  </section>
+
+  <section class="p-6 flex-1">
+    <div class="flex justify-between mb-4">
+      <h2 class="text-2xl font-semibold">My Playlists</h2>
+      <button id="createPlaylistBtn" class="bg-purple-500 hover:bg-purple-600 px-3 py-1 rounded">+ Create</button>
+    </div>
+    <div id="playlistList" class="space-y-4"></div>
+  </section>
+
+  <div id="playlistModal" class="hidden fixed inset-0 bg-black bg-opacity-50 flex items-center justify-center">
+    <div class="bg-gray-800 p-6 rounded w-80">
+      <h3 class="mb-3">New Playlist</h3>
+      <input id="playlistNameInput" type="text" placeholder="Playlist name"
+        class="w-full p-2 rounded bg-gray-700 text-white mb-4"/>
+      <div class="flex justify-end space-x-2">
+        <button id="cancelPlaylistBtn" class="bg-gray-500 px-3 py-1 rounded">Cancel</button>
+        <button id="savePlaylistBtn" class="bg-purple-500 px-3 py-1 rounded">Save</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

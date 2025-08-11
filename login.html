@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>EchoWave - Login</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-900 text-white flex flex-col items-center justify-center min-h-screen">
+
+  <div class="flex flex-col items-center mb-8">
+    <img src="logo.png" alt="EchoWave Logo" class="w-16 h-16 mb-3"/>
+    <h1 class="text-3xl font-bold">EchoWave</h1>
+    <p class="text-gray-400">Login to manage playlists</p>
+  </div>
+
+  <div class="bg-gray-800 p-6 rounded shadow-lg w-80">
+    <form id="loginForm" class="space-y-4">
+      <div>
+        <label>Email</label>
+        <input type="email" id="email" placeholder="you@example.com" 
+          class="w-full p-2 rounded bg-gray-700 text-white" required/>
+      </div>
+      <div>
+        <label>Password</label>
+        <input type="password" id="password" placeholder="••••••••" 
+          class="w-full p-2 rounded bg-gray-700 text-white" required/>
+      </div>
+      <button type="submit" class="w-full bg-purple-500 hover:bg-purple-600 p-2 rounded">Login</button>
+    </form>
+    <p id="loginError" class="text-red-500 text-sm mt-3 hidden">Invalid email or password</p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
